@@ -1,0 +1,28 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "A  basic React Project ",
+  "keywords": [],
+  "homepage": "https://github.com/iim-amit/React#readme",
+  "bugs": {
+    "url": "https://github.com/iim-amit/React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iim-amit/React.git"
+  },
+  "license": "ISC",
+  "author": "Amit Kumar",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest",
+    "start": "parcel App.js "
+  },
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
